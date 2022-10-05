@@ -64,3 +64,8 @@ https://github.com/TecOrb-Developers/rails-doorkeeper-auth
   * Create a new remote repository using GitHub  
   * Change README.md and documentation added
   * Code Commited and Pushed to GitHub repository
+
+## About action cable channel
+User need to subscribe a chat channel to get notify through action cable. Action Cable url will be send by server where the application is hosted followed by the /cable path. Channel name is initiated by a prefix 'notify_' and user's id. 
+
+To subscribe a channel user need to send their access token in 'session_token' key at the time of subscription request. Once user will be authenticated successfully, server will allow to subscribe the requested channel for the client.
