@@ -1,0 +1,13 @@
+### Action Cable Response Codes for notifications
+
+We are managing Action Cable notifications by their codes. 
+
+Here are the codes to handle the received notifications on client applications.
+
+- 10: New Message
+
+- 11: Remove Message
+
+- 12: Seen Message
+
+- 14: Delivered Message
