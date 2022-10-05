@@ -8,6 +8,7 @@ Create **configuration.yml** file inside **config** directory to setup required 
 ## Required variables to define in configuration.yml
 Here are the variables we need to define in this file:
 
+````
 DB_DEVELOPMENT: db_name_development
 
 DB_DEVELOPMENT_USERNAME: database_username
@@ -27,3 +28,4 @@ JWT_SECRET: jwt_secret_strong_xxxxxxxxxxxxxxxxxxxxxxx
 MYSQL_SOCKET: /tmp/mysql.sock
 
 ACTIONCABLE_BASE: https://your-frontend-application-endpoint
+````
